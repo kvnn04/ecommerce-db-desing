@@ -15,3 +15,6 @@ Este repositorio contiene el diseño y los scripts DDL para la base de datos de 
 * **Users:** Datos de clientes.
 * **Products:** Catálogo de artículos.
 * **Orders:** Registro de ventas y transacciones.
+
+## 📄 Documentación
+* **Enlace al proyecto: https://docs.google.com/document/d/1br6b2stYXrE2q8vh6wtSkvqRewmGY6gUIEcccuAzyEY/edit?usp=sharing
